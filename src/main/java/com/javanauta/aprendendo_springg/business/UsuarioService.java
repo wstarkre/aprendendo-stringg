@@ -13,7 +13,6 @@ import java.lang.module.ResolutionException;
 @RequiredArgsConstructor
 public class UsuarioService {
 
-
     private final UsuarioRepository usuarioRepository;
     private final PasswordEncoder passwordEncoder;
 
